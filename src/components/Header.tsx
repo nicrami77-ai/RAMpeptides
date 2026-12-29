@@ -8,7 +8,6 @@ import { useCart } from "@/components/CartContext";
 const NAV = [
   { href: "/", label: "Home" },
   { href: "/products", label: "Products" },
-  { href: "/lab-results", label: "Lab Results" },
   { href: "/about", label: "About" },
   { href: "/contact", label: "Contact" },
 ];
@@ -29,9 +28,6 @@ export default function Header() {
             priority
             className="h-9 md:h-10 w-auto"
           />
-          <span className="hidden sm:block uppercase tracking-[0.22em] text-[var(--muted)] text-[9px] md:text-[10px] mt-1">
-            🫡 Veteran-owned · Family-operated
-          </span>
         </Link>
 
         <nav className="hidden md:flex items-center gap-7 text-sm tracking-wide">

@@ -15,22 +15,7 @@ export default function Footer() {
               className="h-10 w-auto opacity-60"
             />
             <p className="text-sm text-[var(--muted)] max-w-md leading-relaxed">
-              Affordable, high-quality peptides for research purposes.
-              Intentional catalog, careful sourcing.
-            </p>
-            <p className="uppercase tracking-[0.22em] text-[var(--muted)] text-[10px]">
-              🫡 Veteran-owned · Family-operated
-            </p>
-            <p className="text-sm text-[var(--muted)]">
-              Third-party tested by{" "}
-              <a
-                href="https://www.janoshik.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="underline hover:text-[var(--foreground)]"
-              >
-                Janoshik Analytical
-              </a>
+              Premium skincare and cosmetic topical serums formulated for deep hydration, firming, and rejuvenation.
             </p>
             <p className="text-sm">
               <a
@@ -53,11 +38,6 @@ export default function Footer() {
               <li>
                 <Link href="/products" className="hover:text-[var(--muted)]">
                   Products
-                </Link>
-              </li>
-              <li>
-                <Link href="/lab-results" className="hover:text-[var(--muted)]">
-                  Lab Results
                 </Link>
               </li>
               <li>
@@ -135,9 +115,7 @@ export default function Footer() {
 
         <div className="border-t border-[var(--border)] mt-16 pt-8 flex flex-col md:flex-row md:items-start md:justify-between gap-4 text-xs text-[var(--muted)] leading-relaxed">
           <p className="max-w-3xl">
-            All products are sold strictly for laboratory and research purposes
-            only. Not for human consumption. Not for veterinary use. Not
-            evaluated by the FDA. Must be 21 or older to purchase.
+            These cosmetic products are intended for topical use only. Not for human consumption.
           </p>
           <p className="whitespace-nowrap">
             © 2026 RAMpeptides LLC. All rights reserved.
