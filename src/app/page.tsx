@@ -7,7 +7,17 @@ export default function HomePage() {
       {/* Hero */}
       <section className="px-6 lg:px-10 pt-10 md:pt-16 pb-10">
         <div className="relative max-w-7xl mx-auto rounded-xl overflow-hidden border border-[var(--border)] text-white bg-black">
-          <div className="absolute inset-0 z-0 bg-neutral-900" />
+          <div className="absolute inset-0 z-0">
+            <video
+              src="/timeless-clocks-bg.mp4"
+              autoPlay
+              loop
+              muted
+              playsInline
+              className="w-full h-full object-cover opacity-60"
+            />
+            <div className="absolute inset-0 bg-black/40" />
+          </div>
           <div className="relative z-10 py-24 md:py-32 flex flex-col items-center text-center">
             <h1 className="font-display text-5xl md:text-7xl lg:text-8xl tracking-[-0.03em] leading-[0.95] drop-shadow-md">
               Timeless
