@@ -47,9 +47,9 @@ export const catalog: Product[] = [
     category: "Topical",
     form: "Topical",
     priceUsd: 60,
-    tagline: "Premium topical cosmetic skin serum. Hydration, firming, and rejuvenation.",
+    tagline: "Loving yourself starts today. The serum your face longs for. The love you deserve.",
     description:
-      "Juvenis-8 is a premium topical cosmetic skin serum formulated with Niacinamide, Hyaluronic Acid, SNAP-8, Matrixyl, and GHK-Cu. It promotes skin firming, collagen rebuilding, and hydration to improve uneven tone and texture. Supplied in a 30mL dropper bottle. For external cosmetic use only.",
+      "Introducing Juvenis-8. Loving yourself starts today. The serum your face longs for. The love you deserve. Made with SNAP-8 for a Botox firming feel, Matrixyl for rebuilding of collagen, GHK-cu for skin healing and formulated with 2% niacinamide. Includes 1% hyaluronic acid for a hydrated feel. Helps improve the look of uneven tone and texture. Finally a serum you love that loves you back.",
     image: "/products/juvenis-8.jpg",
     specs: {
       purity: "Cosmetic Grade Serum",
