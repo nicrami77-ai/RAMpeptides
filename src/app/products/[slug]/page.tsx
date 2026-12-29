@@ -54,7 +54,7 @@ export default async function ProductDetailPage({
             loop
             muted
             playsInline
-            className="w-full h-[30vh] md:h-[40vh] object-cover"
+            className="w-full h-[45vh] md:h-[55vh] object-cover object-[center_20%]"
           />
         </div>
       </section>
