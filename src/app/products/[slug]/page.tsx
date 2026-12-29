@@ -49,7 +49,7 @@ export default async function ProductDetailPage({
       <section className="w-full">
         <div className="relative w-full bg-white border-b border-[var(--border)]">
           <video
-            src="/vial-3d-stylized.mp4"
+            src="/juvenis-8-360.mp4"
             autoPlay
             loop
             muted
@@ -229,59 +229,17 @@ export default async function ProductDetailPage({
               <div className="max-w-3xl text-xs text-[var(--muted)] leading-relaxed space-y-4">
                 <p>
                   <strong>Notice</strong><br />
-                  All products offered by RAMpeptides LLC are sold strictly for laboratory research purposes. They are not intended for human or animal consumption, injection, diagnosis, treatment, cure, or prevention of disease. They must not be used in foods, drugs, cosmetics, medical devices, or any clinical applications.
+                  These cosmetic products are intended for topical use only. They are not intended for human or animal consumption, injection, diagnosis, treatment, cure, or prevention of disease.
                 </p>
                 <p>
-                  Statements and materials provided by RAMpeptides LLC have not been evaluated by the U.S. Food and Drug Administration. All information is for educational and research purposes only and is not a substitute for professional medical advice. RAMpeptides LLC is a chemical supplier. RAMpeptides LLC is not a compounding pharmacy or chemical compounding facility as defined under 503A of the Federal Food, Drug, and Cosmetic Act. RAMpeptides LLC is not an outsourcing facility as defined under 503B of the Federal Food, Drug, and Cosmetic Act.
+                  Statements and materials provided by RAMpeptides LLC have not been evaluated by the U.S. Food and Drug Administration. All information is for educational purposes only and is not a substitute for professional medical advice.
                 </p>
               </div>
             </div>
 
-            {/* COA */}
-            {product.coaUrl && (
-              <div className="mt-12 border border-[var(--border)] rounded-xl p-6 md:p-8">
-                <p className="uppercase tracking-[0.22em] text-[10px] text-[var(--muted)] mb-3">
-                  Certificate of Analysis
-                </p>
-                <h3 className="font-display text-2xl tracking-tight mb-4">
-                  Verify lab report
-                </h3>
-                <p className="text-sm text-[var(--muted)] leading-relaxed mb-6">
-                  Lot-level COA covers identity, purity by HPLC, and mass
-                  confirmation. Scan the code or open the verified report
-                  directly from Janoshik Analytical.
-                </p>
-                <div className="flex flex-col sm:flex-row gap-6 sm:items-center">
-                  <CoaQrCode value={product.coaUrl} />
-                  <div className="space-y-3">
-                    <p className="uppercase tracking-[0.22em] text-[10px] text-[var(--muted)]">
-                      Verified by Janoshik Analytical
-                    </p>
-                    {product.verificationKey && (
-                      <p className="text-xs text-[var(--muted)]">
-                        Verification key:{" "}
-                        <span className="font-mono text-[var(--foreground)]">
-                          {product.verificationKey}
-                        </span>
-                      </p>
-                    )}
-                    <a
-                      href={product.coaUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-block bg-[var(--foreground)] text-[var(--background)] uppercase tracking-[0.18em] text-[10px] font-semibold px-5 py-3 rounded-full hover:opacity-90 transition-opacity"
-                    >
-                      Verify lab report →
-                    </a>
-                  </div>
-                </div>
-              </div>
-            )}
-
             <div className="mt-10 text-xs text-[var(--muted)] leading-relaxed space-y-1">
               <p>
-                For laboratory and research use only. Not for human or
-                veterinary consumption. Not evaluated by the FDA.
+                For external cosmetic use only. Not evaluated by the FDA.
               </p>
               <p>Must be 21 or older to purchase.</p>
             </div>

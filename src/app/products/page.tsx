@@ -1,12 +1,11 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { catalog, isExtrasProduct } from "@/lib/catalog";
 import ProductCard from "@/components/ProductCard";
 
 export const metadata: Metadata = {
   title: "Products · RAMpeptides",
   description:
-    "Reference-grade peptide products and laboratory reconstitution solution. Lot-traceable, third-party verified.",
+    "Premium cosmetic skin serums for hydration and rejuvenation.",
 };
 
 export default function ProductsPage() {
@@ -18,7 +17,7 @@ export default function ProductsPage() {
         <div className="max-w-7xl mx-auto pt-16 md:pt-24">
           <div className="rounded-xl overflow-hidden border border-[var(--border)] max-w-4xl mx-auto bg-black">
             <video
-              src="/vial-3d-stylized.mp4"
+              src="/juvenis-8-360.mp4"
               autoPlay
               loop
               muted
@@ -35,33 +34,16 @@ export default function ProductsPage() {
             Catalog
           </p>
           <h1 className="font-display text-5xl md:text-7xl tracking-[-0.03em] mb-6">
-            Products.
+            Shop.
           </h1>
           <p className="max-w-2xl text-base md:text-lg text-[var(--muted)] leading-relaxed mb-16">
-            Reference-grade research materials for laboratory use only.
+            Premium skincare and cosmetic topical serums formulated for daily rejuvenation.
           </p>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
             {mainCatalog.map((p) => (
               <ProductCard key={p.slug} product={p} />
             ))}
-          </div>
-
-          <div className="mt-16 md:mt-20 pt-10 border-t border-[var(--border)] flex flex-col sm:flex-row sm:items-center sm:justify-between gap-5">
-            <div>
-              <p className="uppercase tracking-[0.22em] text-[10px] text-[var(--muted)] mb-2">
-                Still want more?
-              </p>
-              <p className="font-display text-2xl md:text-3xl tracking-tight">
-                Check out Merch-Extras.
-              </p>
-            </div>
-            <Link
-              href="/extras"
-              className="inline-block self-start sm:self-auto bg-[var(--foreground)] text-[var(--background)] uppercase tracking-[0.18em] text-xs font-semibold px-7 py-3.5 rounded-full hover:opacity-90 transition-opacity"
-            >
-              Merch-Extras →
-            </Link>
           </div>
         </div>
       </section>
