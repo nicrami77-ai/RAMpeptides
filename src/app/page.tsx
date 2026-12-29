@@ -69,6 +69,22 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* Video Loop */}
+      <section className="px-6 lg:px-10 pb-20 md:pb-28">
+        <div className="max-w-7xl mx-auto">
+          <div className="rounded-xl overflow-hidden border border-[var(--border)] max-w-4xl mx-auto bg-[#dcdcd8]">
+            <video
+              src="/juvenis-8-application.mp4"
+              autoPlay
+              loop
+              muted
+              playsInline
+              className="w-full h-auto"
+            />
+          </div>
+        </div>
+      </section>
+
       {/* Featured catalog */}
       <section className="border-t border-[var(--border)] px-6 lg:px-10">
         <div className="max-w-7xl mx-auto py-20 md:py-28 text-center flex flex-col items-center">
